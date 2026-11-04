@@ -42,7 +42,7 @@ _(Here's the English version &rarr; [Big O Cheat Sheet](https://www.happycoders.
 
 [<img src="/img/java-versionen-cheat-sheet-mockup.png" alt="Java-Versionen PDF Cheat Sheet Mockup" width="468">](https://www.happycoders.eu/de/java-versionen/)
 
-* Vermeide langwierige Recherche mit diesem **kompakten Überblick über alle Java-Versionen von Java 10 bis Java 26**.
+* Vermeide langwierige Recherche mit diesem **kompakten Überblick über alle Java-Versionen von Java 10 bis Java 27**.
 * Entdecke die **innovativen Features** jeder neuen Java-Version, zusammengefasst auf je einer Seite.
 * **Überzeuge dein Team** mit deinem stets aktuellen Wissen über die neueste Java-Version.
 
